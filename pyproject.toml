@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funding-arb-starter"
+version = "0.1.0"
+description = "Read-only Python client & spread scanner for Proiek Quant API (quant.i4bc.com)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0,<0.29.0",
+    "python-dotenv>=1.0.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0,<9.0.0",
+    "respx>=0.21.0,<0.23.0",
+]
+
+[project.scripts]
+funding-arb-scan = "funding_arb_starter.scanner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
