@@ -1,8 +1,8 @@
 # funding-arb-starter (`proiek-labs/funding-arb-starter`)
 
-Open-source, **100% read-only** Python starter kit for monitoring cross-venue perpetual funding-rate arbitrage opportunities across **Hyperliquid**, **dYdX v4**, **MEXC Futures**, and **Jupiter Perpetuals** using the [Proiek Quant API](https://quant.i4bc.com).
+Open-source, **100% read-only** Python starter kit for monitoring cross-venue perpetual funding-rate arbitrage opportunities across **Hyperliquid**, **dYdX v4**, **MEXC Futures**, and **Jupiter Perpetuals** using **I4BC.QUANT** ([quant.i4bc.com](https://quant.i4bc.com)).
 
-> **Disclaimer**: Operated by Proiek LLC (Wyoming, USA). This starter kit is strictly read-only market intelligence (zero custody, zero private keys, zero order submission). Provided AS-IS and does not constitute financial advice.
+> **Disclaimer**: I4BC.QUANT is operated by Proiek LLC (Wyoming, USA). This starter kit is strictly read-only market intelligence (zero custody, zero private keys, zero order submission). Provided AS-IS and does not constitute financial advice.
 
 ## Features
 
@@ -40,5 +40,5 @@ with ProiekQuantClient(api_key="pk_live_...") as client:
 
 ## Get an API Key
 
-- **Free Delayed (15m, 5 req/min)** or **Real-Time Plans (USDC on Base / Arbitrum / Solana)**: [quant.i4bc.com](https://quant.i4bc.com/#pricing)
+- **Free Delayed (15m, 5 req/min)** or **Real-Time Plans (USDC on Base / Arbitrum / Solana)**: [quant.i4bc.com](https://quant.i4bc.com/#pricing) — no email required.
 - **OpenAPI 3.1 Docs**: [quant.i4bc.com/docs](https://quant.i4bc.com/docs)
