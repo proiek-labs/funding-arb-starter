@@ -2,6 +2,9 @@
 
 Open-source, **100% read-only** Python starter kit for monitoring cross-venue perpetual funding-rate arbitrage opportunities across **Hyperliquid**, **dYdX v4**, **MEXC Futures**, and **Jupiter Perpetuals** using **I4BC.QUANT** ([quant.i4bc.com](https://quant.i4bc.com)).
 
+**Live 15m-delayed board:** [quant.i4bc.com](https://quant.i4bc.com) · **8h Top-3 Telegram digest:** [t.me/i4bc_quant](https://t.me/i4bc_quant)
+
+
 > **Disclaimer**: I4BC.QUANT is operated by Proiek LLC (Wyoming, USA). This starter kit is strictly read-only market intelligence (zero custody, zero private keys, zero order submission). Provided AS-IS and does not constitute financial advice.
 
 ## Features
